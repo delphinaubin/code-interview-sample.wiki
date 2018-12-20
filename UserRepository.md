@@ -7,6 +7,7 @@ export default class UserRepository {
       const userDao = new UserDao()
       let created = 0
       let updated = 0
+
       users.map(async (el) => {
         const flag = (await userDao.getUserById(el.id)) === undefined ? true : false 
         if(flag) {
