@@ -14,7 +14,7 @@ export default class UserRepository {
           await userDao.addUser(el)
           created++
         } else {
-          // Save the user if it doesnt exist in database
+          // Update the user if it exists in database
           await userDao.updateUser(el)
           updated++
         }
